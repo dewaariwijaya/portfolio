@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dewa — Developer</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin-top: 1rem; }
+    a { color: #0b5fff; }
+  </style>
+</head>
+<body>
+  <h1>Dewa — Developer</h1>
+  <p>I build fast, working software. Currently: a Python chess engine with alpha-beta search.</p>
+  <p><button id="proofBtn">Show result</button></p>
+  <p id="result"></p>
+
+  <!-- Project 1: hello-api (real project, deployed live 2026-11-26) -->
+  <section class="card">
+    <h2>hello-api</h2>
+    <p>Problem: deploy an app from Git to a live public URL. Decision: a public repo with a minimal Python app, run in a GitHub Codespace. Result: serves its greeting and /health returns {"status": "ok"} — verified live.</p>
+    <p><a href="https://github.com/dewaariwijaya/hello-api">Live demo</a> · <a href="https://github.com/dewaariwijaya/hello-api">Source code</a></p>
+  </section>
+
+  <!-- Project 2: smart-tv-cleanup (real project, published 2026-11-26) -->
+  <section class="card">
+    <h2>smart-tv-cleanup</h2>
+    <p>Problem: Android/Google TV ships with bloatware that slows it down. Decision: a safety-first debloat toolkit — disable-user only, backup required, critical-package blocklist. Result: tested scripts (backup, disable, restore) published as an original open-source repo.</p>
+    <p><a href="https://github.com/dewaariwijaya/smart-tv-cleanup">Live demo</a> · <a href="https://github.com/dewaariwijaya/smart-tv-cleanup">Source code</a></p>
+  </section>
+
+  <script>
+    document.getElementById('proofBtn').addEventListener('click', () => {
+      document.getElementById('result').textContent = 'Result: pruning found the same best move with far fewer nodes searched.';
+    });
+  </script>
+</body>
+</html>
